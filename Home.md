@@ -1,0 +1,1 @@
+The SuperTuxKart Wiki is [here](https://supertuxkart.net/Community)
