@@ -1,0 +1,1 @@
+it is just one of the pioneer stupid you the shit . no why you go to burn yourself. 
