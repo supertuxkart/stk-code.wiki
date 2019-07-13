@@ -1,5 +1,5 @@
 21 April 1947 (72 years old)
-Kyoto, Japan 
+(Kyoto, Japan) 
 
 Height 152cm
 
